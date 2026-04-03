@@ -1,24 +1,27 @@
-<h1 align="center">Hi, I'm Vijaya Sai Latha 👋</h1>
+<h1 align="center">Vijaya Sai Latha Pulipati</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vijaya-sai-latha/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&random=false&width=500&lines=Software+Developer;MS+CS+%40+UT+Dallas;Teaching+Assistant;Microservices+%C2%B7+ML+%C2%B7+Full-Stack" alt="Typing SVG" />
   </a>
-  <a href="mailto:vijayasailatha@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vijaya-sai-latha/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:vijayasailatha@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/pvsailatha711"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-### About Me
+### Hi there, I'm Vijaya! 👋
 
-🎓 **MS Computer Science** @ UT Dallas — Dean's Graduate Scholarship | GPA: 3.81  
-💼 Ex-Software Developer @ **Infosys** | Ex-Programmer Analyst @ **Cognizant**  
-🏫 **Teaching Assistant** @ UTD — Data Structures & Algorithms, Language Paradigms  
-📍 Dallas, TX  
+Full-stack software engineer with a passion for building scalable systems and ML-powered applications. I started in enterprise microservices at Infosys, modernizing legacy systems for global asset management clients, and have since expanded into distributed systems, NLP, and computer vision. I hold an MS in Computer Science from UT Dallas (Dean's Graduate Scholar, 3.81 GPA) and love shipping things that work reliably at scale.
 
-I'm a full-stack software engineer who loves building scalable systems — from microservices and distributed backends to ML-powered applications. I enjoy shipping things that work reliably at scale.
+- 🚀 Currently building open-source tools and exploring multi-model AI systems!
+- 🏫 Teaching Assistant @ UTD for Data Structures & Algorithms and Language Paradigms
+- ☁️ Certified Salesforce Administrator | Advanced RPA Professional
+- 🤝 Let's connect and build tech that matters!
 
 ---
 
@@ -46,18 +49,6 @@ I'm a full-stack software engineer who loves building scalable systems — from 
 
 ---
 
-### Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [ClickWorthy](https://github.com/pvsailatha711/ClickWorthy) | Distributed microservices app that detects YouTube clickbait via NLP + computer vision, with a Chrome extension | Spring Boot, Python, Kafka |
-| [FSB](https://github.com/pvsailatha711/FSB) | Chrome extension for autonomous browser automation via natural language using multi-model LLM orchestration | JavaScript, xAI Grok, Gemini |
-| [PalladiumSQL](https://github.com/pvsailatha711/PalladiumSQL) | Lightweight RDBMS in Java with B+ tree indexing and custom page-based storage | Java |
-| [Photo Sharing App](https://github.com/pvsailatha711/Photo-Sharing-App) | Full-stack photo-sharing platform with auth, uploads, and real-time commenting | React, Express.js, MongoDB |
-| [Bitcoin Price Prediction](https://github.com/pvsailatha711/Bitcoin-Price-Prediction) | Deep learning comparison of RNN-LSTM, Bi-LSTM, and Bi-GRU for time-series forecasting | Python, TensorFlow |
-
----
-
 ### GitHub Stats
 
 <p align="center">
@@ -67,6 +58,4 @@ I'm a full-stack software engineer who loves building scalable systems — from 
 
 ---
 
-<p align="center">
-  <i>Eligible for OPT (up to 36 months) — open to full-time opportunities in software engineering & ML.</i>
-</p>
+<p align="center"><i>Eligible for OPT (up to 36 months) — open to full-time opportunities in software engineering & ML.</i></p>
