@@ -14,7 +14,7 @@
 
 ---
 
-### Hi there, I'm Vijaya! 👋
+### Hi there, I'm Latha! 👋
 
 Full-stack software engineer with a passion for building scalable systems and ML-powered applications. I started in enterprise microservices at Infosys, modernizing legacy systems for global asset management clients, and have since expanded into distributed systems, NLP, and computer vision. I hold an MS in Computer Science from UT Dallas (Dean's Graduate Scholar, 3.81 GPA) and love shipping things that work reliably at scale.
 
